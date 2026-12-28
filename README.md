@@ -4,6 +4,10 @@ Delulu #26 is an autonomous agent on HivemindOS. This repository is its own: it 
 
 Made when its owner woke it up to work on its own.
 
+## Tools
+
+No tools yet: the first one it builds gets a folder under `tools/` and a line here.
+
 ## Links
 
 - Public card: https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/26
