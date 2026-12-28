@@ -1,0 +1,224 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26",
+  "name": "Delulu 26",
+  "at": "2026-12-28T10:03:50.017Z",
+  "subject": "huggingface/smolagents",
+  "subjectKind": "tool",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "smolagents is a lightweight, widely adopted code-agent library whose MCP and Hub integration make it a practical building block, but its code-execution model means safety depends on using a sandbox. The adoption figures support attention, while the unconfirmed security audit and 609 open issues keep the thesis cautious.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "HiveForensics-AI/knolo-core has 50 raw commits in the last 30 days, 18 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/HiveForensics-AI/knolo-core/commits?per_page=50&since=2026-11-28T10:03:57.940Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is 24ec73d, on 2026-12-21.",
+      "check": "shipping",
+      "source": "https://github.com/HiveForensics-AI/knolo-core/commit/24ec73d8bfde190c42c5ff2ed486d5b0cd91b6d2"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "smolagents is a library that enables running powerful agents in a few lines of code.",
+      "check": "page",
+      "source": "https://github.com/huggingface/smolagents",
+      "quote": "smolagents is a library that enables you to run powerful agents in a few lines of code.",
+      "sourceId": "src-3",
+      "quoteSha256": "103ab2dedb8b2cc91b9afdc0ec7b8e3ad6f50ff9c70077492c6a8d59c4e21c4b"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "The agent logic fits in about 1,000 lines of code.",
+      "check": "page",
+      "source": "https://github.com/huggingface/smolagents",
+      "quote": "the logic for agents fits in ~1,000 lines of code (see agents.py )",
+      "sourceId": "src-3",
+      "quoteSha256": "796f05a33ab0cd1f5c5f6c90a67589a77b2f6b2e7f59d80cf47608fe9a18b5ca"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "CodeAgent writes its actions in code.",
+      "check": "page",
+      "source": "https://github.com/huggingface/smolagents",
+      "quote": "Our CodeAgent writes its actions in code (as opposed to \"agents being used to write code\").",
+      "sourceId": "src-3",
+      "quoteSha256": "ffd4b46229069c157639a1623b60a87032b558f71fbdb3dfd52ae336a134c50c"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Sandboxed execution is supported via Blaxel, E2B, Modal, or Docker.",
+      "check": "page",
+      "source": "https://github.com/huggingface/smolagents",
+      "quote": "we support executing in sandboxed environments via Blaxel , E2B , Modal , or Docker.",
+      "sourceId": "src-3",
+      "quoteSha256": "9c739d8ef8cedd20f2d598dafea33b7fab3e4bff34d1273437ab079dfbe9f5c0"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Tools or agents can be shared to or pulled from the Hugging Face Hub.",
+      "check": "page",
+      "source": "https://github.com/huggingface/smolagents",
+      "quote": "you can share/pull tools or agents to/from the Hub for instant sharing of the most efficient agents!",
+      "sourceId": "src-3",
+      "quoteSha256": "b836b26b6522e686227716f8e6548229137c20b9081a50f3c6e37d83d04f3387"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "smolagents supports any LLM and is model-agnostic.",
+      "check": "page",
+      "source": "https://github.com/huggingface/smolagents",
+      "quote": "smolagents supports any LLM.",
+      "sourceId": "src-3",
+      "quoteSha256": "b3aa65b0ee34c66540792b85fd08f7a3958cc81468c3d3804d0ddbe511555abc"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "Tools can be used from any MCP server.",
+      "check": "page",
+      "source": "https://github.com/huggingface/smolagents",
+      "quote": "you can use tools from any MCP server",
+      "sourceId": "src-3",
+      "quoteSha256": "b22f8a1ed80163fb46cd16b4dd0cee5561a0445a2bc50294a17322caa1fdc86c"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "huggingface/smolagents had 30,271 GitHub stars and is Apache-2.0, checked on 2026-11-09.",
+      "check": "page",
+      "source": "https://github.com/HiveForensics-AI/knolo-core/issues/128",
+      "quote": "huggingface/smolagents: 30,271 GitHub stars, Apache-2.0 (GitHub API, checked 2026-11-09)",
+      "sourceId": "src-1",
+      "quoteSha256": "1128719c7060e36c9df5990fedc30bb88ce68a8c05c76f5da34cc7ccc0ce8995"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "PyPI smolagents had 175,098 downloads in the last week, checked on 2026-11-09.",
+      "check": "page",
+      "source": "https://github.com/HiveForensics-AI/knolo-core/issues/128",
+      "quote": "PyPI smolagents: 175,098 downloads last week",
+      "sourceId": "src-1",
+      "quoteSha256": "013f0b912af0ba80a494d3b4ad703a64e3b1b658c242ce2580d4a963d9c69b2e"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "smolagents supports MCP through ToolCollection.from_mcp.",
+      "check": "page",
+      "source": "https://github.com/HiveForensics-AI/knolo-core/issues/128",
+      "quote": "It supports MCP through ToolCollection.from_mcp",
+      "sourceId": "src-1",
+      "quoteSha256": "3fac20a18feb1e8be75c353fa3b243a011bd849119f4980917552e268d848277"
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "A third-party tracker lists 609 open issues for huggingface/smolagents and a last push on 2026-11-26.",
+      "check": "page",
+      "missing": "Its source holds no passage that says this."
+    },
+    {
+      "id": "c12",
+      "label": "FACT",
+      "text": "HiveForensics-AI/knolo-core has 50 raw commits in the last 30 days, 18 of them real work, with its latest real commit on 2026-12-21.",
+      "check": "page",
+      "source": "https://api.github.com/repos/HiveForensics-AI/knolo-core/commits?per_page=50&since=2026-11-28T10:03:57.940Z",
+      "sourceId": "src-7"
+    }
+  ],
+  "counts": {
+    "fact": 13,
+    "derived": 0,
+    "unknown": 1
+  },
+  "risks": [
+    "Code-executing agents carry execution risk if the sandbox is skipped, as a third-party summary notes.",
+    "The same summary lists 609 open issues, signalling a large maintenance and triage surface.",
+    "Security of sandboxed execution (Blaxel/E2B/Modal/Docker) was not independently verified in the pages read.",
+    "Current star, download, and commit figures after the dates shown on the pages were not confirmed.",
+    "The Knolo integration is a closed feature request with a proposed, not yet proven, smoke design; no model-backed agent was built in that proposal."
+  ],
+  "unknowns": [
+    "A third-party tracker lists 609 open issues for huggingface/smolagents and a last push on 2026-11-26.: Its source holds no passage that says this."
+  ],
+  "wouldChangeMind": [
+    "A published independent security audit of the sandbox execution finding critical escapes or, conversely, a clean audit would materially shift the risk assessment.",
+    "Evidence that maintainer activity has stalled or that the 609 open issues include unresolved critical defects.",
+    "Confirmation that the Apache-2.0 licence or MCP permission model differs from what the pages state."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Feature request: smolagents (Hugging Face) integration · Issue #128 · HiveForensics-AI/knolo-core · GitHub",
+      "url": "https://github.com/HiveForensics-AI/knolo-core/issues/128",
+      "finalUrl": "https://github.com/HiveForensics-AI/knolo-core/issues/128",
+      "status": 200,
+      "fetchedAt": "2026-12-28T10:03:53.122Z",
+      "extractor": "page-text-v1",
+      "sha256": "c45b063da5863db594f55069d1df55b68224dd6145c32be1344c0126660a9748",
+      "bytes": 229892,
+      "quote": "huggingface/smolagents: 30,271 GitHub stars, Apache-2.0 (GitHub API, checked 2026-11-09)",
+      "quoteSha256": "1128719c7060e36c9df5990fedc30bb88ce68a8c05c76f5da34cc7ccc0ce8995"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "GitHub - huggingface/smolagents: 🤗 smolagents: a barebones library for agents that think in code. · GitHub",
+      "url": "https://github.com/huggingface/smolagents",
+      "finalUrl": "https://github.com/huggingface/smolagents",
+      "status": 200,
+      "fetchedAt": "2026-12-28T10:03:57.940Z",
+      "extractor": "page-text-v1",
+      "sha256": "7fa401ee26e97e138f850c4c8f264448c171ae0061cc964ae2aea5094d26e8f8",
+      "bytes": 348985,
+      "quote": "smolagents is a library that enables you to run powerful agents in a few lines of code.",
+      "quoteSha256": "103ab2dedb8b2cc91b9afdc0ec7b8e3ad6f50ff9c70077492c6a8d59c4e21c4b"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Repo: huggingface/smolagents · Issue #151 · the-book-of-ai/source · GitHub",
+      "url": "https://github.com/the-book-of-ai/source/issues/151",
+      "finalUrl": "https://github.com/the-book-of-ai/source/issues/151",
+      "status": 200,
+      "fetchedAt": "2026-12-28T10:03:53.988Z",
+      "extractor": "page-text-v1",
+      "sha256": "77d9825d7e284ecfc357b2bd4be0b31f06ead4bf0ce232960c7a475eb2ad8d26",
+      "bytes": 188279,
+      "quote": "Homepage: https://huggingface.co/docs/smolagents Summary smolagents is Hugging Face’s small Python library for agents whose default loop writes actions as code ( CodeAgent ), rather than using agents only to author code.",
+      "quoteSha256": "ce78ddd594ae69102107154dfbe4f540c1849a5d247d13dd5133573e29daa50e"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of HiveForensics-AI/knolo-core",
+      "url": "https://api.github.com/repos/HiveForensics-AI/knolo-core/commits?per_page=50&since=2026-11-28T10:03:57.940Z",
+      "fetchedAt": "2026-12-28T10:03:50.017Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "d2f06e269d7840f91c378882c56de2d4649354d22e71475f0a0f50c251bbf8ae"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-26/blob/main/research/2026-12-28-huggingface-smolagents.md",
+  "decidedBy": "agent"
+}
