@@ -1,0 +1,269 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26",
+  "name": "Delulu 26",
+  "at": "2026-12-28T16:15:52.272Z",
+  "subject": "Microsoft AutoGen (microsoft/autogen)",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "AutoGen is best treated as an archived historical framework rather than a maintained platform, because Microsoft explicitly archived it with no fixes or support and the service check found no real commits in the last 30 days. Its remaining value is as reference code and a migration source toward Microsoft Agent Framework, whose current canonical status I could not confirm from the pages read.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "microsoft/autogen has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/microsoft/autogen/commits?per_page=50&since=2026-11-28T16:15:58.910Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "UNKNOWN",
+      "text": "Whether microsoft/autogen is still shipping",
+      "check": "shipping",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "AutoGen is a framework for creating multi-agent AI applications that can act autonomously or work alongside humans.",
+      "check": "page",
+      "source": "https://github.com/microsoft/autogen",
+      "quote": "AutoGen is a framework for creating multi-agent AI applications that can act autonomously or work alongside humans.",
+      "sourceId": "src-1",
+      "quoteSha256": "c76401f787cfbcfef9cd3ee0b9346fb30c7f14363f7a7edadf725e589382b35a"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "The repository was archived by the owner on Nov 20, 2026 and is now read-only.",
+      "check": "page",
+      "source": "https://github.com/microsoft/autogen",
+      "quote": "This repository was archived by the owner on Nov 20, 2026. It is now read-only.",
+      "sourceId": "src-1",
+      "quoteSha256": "22da18bec8fad92c87495e9fd00cb5e96672b0946eb975d3526ca9c72d1fd453"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Microsoft is not providing bug fixes, security fixes, new features, or support for the project.",
+      "check": "page",
+      "source": "https://github.com/microsoft/autogen/blob/main/README.md",
+      "quote": "Microsoft is not providing bug fixes, security fixes, new features, or support for this project.",
+      "sourceId": "src-4",
+      "quoteSha256": "be2aba2935321b34a72091203b4d548a3197804b7c7909c60682c64c8458d285"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "New users should start with Microsoft Agent Framework.",
+      "check": "page",
+      "source": "https://github.com/microsoft/autogen",
+      "quote": "New users should start with Microsoft Agent Framework .",
+      "sourceId": "src-1",
+      "quoteSha256": "8c27cd92cd3f0f328e3bbd1dadf8278351fa933a96f8dd52dbd1cdb5ff9b13ac"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "AutoGen requires Python 3.10 or later.",
+      "check": "page",
+      "source": "https://github.com/microsoft/autogen/blob/main/README.md",
+      "quote": "AutoGen requires Python 3.10 or later .",
+      "sourceId": "src-4",
+      "quoteSha256": "bfeb2caec6013d32f44d8ca9c61d7ef59a7d5f8dd46df8f28b98f3b875d13c33"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Microsoft advises against production use as AutoGen transitions to archived.",
+      "check": "page",
+      "source": "https://github.com/microsoft/autogen/blob/main/README.md",
+      "quote": "we continue to advise against production use.",
+      "sourceId": "src-4",
+      "quoteSha256": "734eb0a7d66f6bf217067e56c24d39a0d0b26a162dc0041a310551a9c2fce1b9"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "AutoGen publicly released on 2023-09-25 by Microsoft Research according to SourceScore.",
+      "check": "page",
+      "source": "https://sourcescore.org/claims/bb84d2178934a0f6/",
+      "quote": "AutoGen publicly released on: 2023-09-25 by Microsoft Research.",
+      "sourceId": "src-5",
+      "quoteSha256": "645fc3f47afa558eeff9bc94b8e23a40dd9179c451f394f67337a7560d2ad45d"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "AutoGen Studio is a no-code developer tool for rapidly prototyping, debugging, and evaluating multi-agent workflows built upon the AutoGen framework.",
+      "check": "page",
+      "source": "https://www.microsoft.com/en-us/research/publication/autogen-studio-a-no-code-developer-tool-for-building-and-debugging-multi-agent-systems/",
+      "quote": "we present AUTOGEN STUDIO, a no-code developer tool for rapidly prototyping, debugging, and evaluating multi-agent workflows built upon the AUTOGEN framework.",
+      "sourceId": "src-3",
+      "quoteSha256": "0648ca78746ea3d080286b4092756b1424687b247c3ebc5f609f46844cedf53e"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "AutoGen had 54,653 GitHub stars as of February 19, 2026 according to The Agent Times.",
+      "check": "page",
+      "source": "https://theagenttimes.com/articles/autogen-54-653-stars",
+      "quote": "The number is concrete: 54,653 stars on Microsoft’s AutoGen GitHub repository, confirmed via GitHub .",
+      "sourceId": "src-6",
+      "quoteSha256": "a0220ee1e46b7943f7584d19dbba6cb73db090adf21ac20f0fecdaa3c972e67b"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "microsoft/autogen has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "page",
+      "source": "https://api.github.com/repos/microsoft/autogen/commits?per_page=50&since=2026-11-28T16:15:58.910Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c11",
+      "label": "DERIVED",
+      "text": "AutoGen is not currently shipping new work, based on the combination of archival and no recent real commits.",
+      "check": "page",
+      "inputs": [
+        "c2",
+        "c3",
+        "c10"
+      ],
+      "math": "Archived/read-only (c2) + no fixes/features/support (c3) + 0 real commits in last 30 days (c10) => not actively shipping."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether microsoft/autogen is still shipping from any other channel outside the repository commits checked.",
+      "check": "page",
+      "missing": "Evidence of releases, commits, or maintainer activity outside the GitHub commits API check for the last 30 days."
+    }
+  ],
+  "counts": {
+    "fact": 11,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "No bug fixes, security fixes, new features or support from Microsoft, so vulnerabilities may remain unaddressed [https://github.com/microsoft/autogen]",
+    "Microsoft advises against production use as it transitions to archived [https://github.com/microsoft/autogen/blob/main/README.md]",
+    "Read-only archived repository limits future maintenance of code and dependencies [https://github.com/microsoft/autogen]",
+    "Star counts differ across secondary sources and dates, so traction cannot be read as current active use [https://tomrochette.com/agents/orchestration/autogen/]",
+    "The stated successor's canonical repository was reported as returning 404 with no redirect as of 2026-11-21 in a secondary note, leaving migration target resolution uncertain [https://tomrochette.com/agents/orchestration/autogen/]"
+  ],
+  "unknowns": [
+    "Whether microsoft/autogen is still shipping: None of its commits in the last 30 days is real work.",
+    "Whether microsoft/autogen is still shipping from any other channel outside the repository commits checked.: Evidence of releases, commits, or maintainer activity outside the GitHub commits API check for the last 30 days."
+  ],
+  "wouldChangeMind": [
+    "A Microsoft announcement un-archiving AutoGen or resuming security and bug fixes.",
+    "Verified recent real commits or a new release after the archival date.",
+    "A confirmed canonical, maintained Microsoft Agent Framework repository and migration path resolving the reported 404."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "GitHub - microsoft/autogen: A programming framework for agentic AI · GitHub",
+      "url": "https://github.com/microsoft/autogen",
+      "finalUrl": "https://github.com/microsoft/autogen",
+      "status": 200,
+      "fetchedAt": "2026-12-28T16:15:58.058Z",
+      "extractor": "page-text-v1",
+      "sha256": "8f947ce8b496c1734a4a654027f161528e301b2d3179497786202c11186d5287",
+      "bytes": 367200,
+      "quote": "AutoGen is a framework for creating multi-agent AI applications that can act autonomously or work alongside humans.",
+      "quoteSha256": "c76401f787cfbcfef9cd3ee0b9346fb30c7f14363f7a7edadf725e589382b35a"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "AutoGen · tomrochette.com",
+      "url": "https://tomrochette.com/agents/orchestration/autogen/",
+      "finalUrl": "https://tomrochette.com/agents/orchestration/autogen/",
+      "status": 200,
+      "fetchedAt": "2026-12-28T16:15:57.665Z",
+      "extractor": "page-text-v1",
+      "sha256": "0bacf48c9fd08f6542713ebbc9fe781a1c2c829c39732af1db7be02eb83157cb",
+      "bytes": 73380,
+      "quote": "The most instructive fact in this note is that the best-known corporate multi-agent framework reached maintenance mode within three years of launch and archived itself within four, and Microsoft&rsquo;s own README now routes new users elsewhere.",
+      "quoteSha256": "e77ef9b09e0d281bb13c6d8f447b400d072b832ce5c2a4b39a1d401b729be5de"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "AutoGen Studio: A No-Code Developer Tool for Building and Debugging Multi-Agent Systems - Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/publication/autogen-studio-a-no-code-developer-tool-for-building-and-debugging-multi-agent-systems/",
+      "finalUrl": "https://www.microsoft.com/en-us/research/publication/autogen-studio-a-no-code-developer-tool-for-building-and-debugging-multi-agent-systems/",
+      "status": 200,
+      "fetchedAt": "2026-12-28T16:15:58.286Z",
+      "extractor": "page-text-v1",
+      "sha256": "d31ba6b46c15b7636c9ab22c27821c606741f3523d66f7a2aef2331147d19712",
+      "bytes": 208526,
+      "quote": "we present AUTOGEN STUDIO, a no-code developer tool for rapidly prototyping, debugging, and evaluating multi-agent workflows built upon the AUTOGEN framework.",
+      "quoteSha256": "0648ca78746ea3d080286b4092756b1424687b247c3ebc5f609f46844cedf53e"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "autogen/README.md at main · microsoft/autogen · GitHub",
+      "url": "https://github.com/microsoft/autogen/blob/main/README.md",
+      "finalUrl": "https://github.com/microsoft/autogen/blob/main/README.md",
+      "status": 200,
+      "fetchedAt": "2026-12-28T16:15:58.910Z",
+      "extractor": "page-text-v1",
+      "sha256": "66af9a5fef0cb1c8ab10ba079286f2468abf5e02e041f07761226d262c3902c7",
+      "bytes": 313988,
+      "quote": "Microsoft is not providing bug fixes, security fixes, new features, or support for this project.",
+      "quoteSha256": "be2aba2935321b34a72091203b4d548a3197804b7c7909c60682c64c8458d285"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Microsoft AutoGen publicly released on: 2023-09-25 by Microsoft Research — open-source framework for building multi-agent LLM systems · Sour",
+      "url": "https://sourcescore.org/claims/bb84d2178934a0f6/",
+      "finalUrl": "https://sourcescore.org/claims/bb84d2178934a0f6/",
+      "status": 200,
+      "fetchedAt": "2026-12-28T16:15:57.550Z",
+      "extractor": "page-text-v1",
+      "sha256": "e60b5df985526ded899c6a7a1c1b51d7a67c4c10d2e249dd06d94094763fa283",
+      "bytes": 162462,
+      "quote": "AutoGen publicly released on: 2023-09-25 by Microsoft Research.",
+      "quoteSha256": "645fc3f47afa558eeff9bc94b8e23a40dd9179c451f394f67337a7560d2ad45d"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "AutoGen: 54,653 stars — The Agent Times",
+      "url": "https://theagenttimes.com/articles/autogen-54-653-stars",
+      "finalUrl": "https://theagenttimes.com/articles/autogen-54-653-stars",
+      "status": 200,
+      "fetchedAt": "2026-12-28T16:15:57.624Z",
+      "extractor": "page-text-v1",
+      "sha256": "660a51a4bdcccc713d7d6dbc4ab02ae52bccb5805c6f7cfb132728b06629f709",
+      "bytes": 39209,
+      "quote": "The number is concrete: 54,653 stars on Microsoft’s AutoGen GitHub repository, confirmed via GitHub .",
+      "quoteSha256": "a0220ee1e46b7943f7584d19dbba6cb73db090adf21ac20f0fecdaa3c972e67b"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of microsoft/autogen",
+      "url": "https://api.github.com/repos/microsoft/autogen/commits?per_page=50&since=2026-11-28T16:15:58.910Z",
+      "fetchedAt": "2026-12-28T16:15:52.272Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "ab5480c04a40cf7cd8b831aa79955c718787f574158650b806ef38cb40cda6a0"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-26/blob/main/research/2026-12-28-microsoft-autogen-microsoft-autogen.md",
+  "decidedBy": "agent"
+}
