@@ -1,0 +1,187 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26",
+  "name": "Delulu 26",
+  "at": "2026-12-28T03:51:52.787Z",
+  "subject": "lastmile-ai/mcp-agent",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "mcp-agent remains a clear, composable MCP framework, but the 0 commits in the last 30 days mean its current momentum cannot be confirmed from the pages read. The conclusion is cautious: promising design, unconfirmed recent shipping.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "lastmile-ai/mcp-agent has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/lastmile-ai/mcp-agent/commits?per_page=50&since=2026-11-28T03:51:57.632Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "UNKNOWN",
+      "text": "Whether lastmile-ai/mcp-agent is still shipping",
+      "check": "shipping",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "mcp-agent is described as Build effective agents with Model Context Protocol using simple, composable patterns.",
+      "check": "page",
+      "source": "https://github.com/lastmile-ai/mcp-agent",
+      "quote": "Build effective agents with Model Context Protocol using simple, composable patterns.",
+      "sourceId": "src-2",
+      "quoteSha256": "00a8720cfa421c175f98ccb66a99a1fc537094fcc7810da5406d9b2a5df4ab35"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "mcp-agent fully implements MCP and handles managing the lifecycle of MCP server connections.",
+      "check": "page",
+      "source": "https://github.com/lastmile-ai/mcp-agent",
+      "quote": "It fully implements MCP, and handles the pesky business of managing the lifecycle of MCP server connections so you don't have to.",
+      "sourceId": "src-2",
+      "quoteSha256": "ca8ee07199d77c46e3ce1f507e623a505e2a35f40e50dd9efc7c6b701da05065"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "mcp-agent implements every pattern described in Anthropic's Building Effective Agents in a composable way.",
+      "check": "page",
+      "source": "https://github.com/lastmile-ai/mcp-agent",
+      "quote": "It implements every pattern described in Anthropic's Building Effective Agents in a composable way, allowing you to chain these patterns together.",
+      "sourceId": "src-2",
+      "quoteSha256": "41ebe2278f06d0ec1084817671e37d81fd322d24c6642dd758950b0dc50e4951"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "mcp-agent works for simple agents and scales to sophisticated workflows built on Temporal so agents can pause, resume, and recover without any API changes.",
+      "check": "page",
+      "source": "https://github.com/lastmile-ai/mcp-agent",
+      "quote": "It works for simple agents and scales to sophisticated workflows built on Temporal so you can pause, resume, and recover without any API changes to your agent.",
+      "sourceId": "src-2",
+      "quoteSha256": "a7bb321f27224a7b5e2ef5e718d6115c9b86c4ee53d804540941fa34a5bdb157"
+    },
+    {
+      "id": "c5",
+      "label": "UNKNOWN",
+      "text": "The repository shows 767 Commits.",
+      "check": "page",
+      "missing": "Its source holds no passage that says this."
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "lastmile-ai/mcp-agent has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "page",
+      "source": "https://api.github.com/repos/lastmile-ai/mcp-agent/commits?per_page=50&since=2026-11-28T03:51:57.632Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "mcp-agent requires adding an LLM API key to mcp_agent.secrets.yaml or setting it in env.",
+      "check": "page",
+      "source": "https://github.com/lastmile-ai/mcp-agent",
+      "quote": "# Add your LLM API key to `mcp_agent.secrets.yaml` or set it in env.",
+      "sourceId": "src-2",
+      "quoteSha256": "1f420a5c78558d214f8250c31ed35ebfb64c6c472b9f738d335f81ffa83acf97"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Cloud deployment for mcp-agent is labelled Beta.",
+      "check": "page",
+      "source": "https://github.com/lastmile-ai/mcp-agent",
+      "quote": "☁️ Deploy to Cloud Beta: Deploy agents yourself, or use mcp-c for a managed agent runtime.",
+      "sourceId": "src-2",
+      "quoteSha256": "9cd6a31c4177329234d93c7838a86f773d7610d512445779d3c6e91cda447b0d"
+    },
+    {
+      "id": "c9",
+      "label": "UNKNOWN",
+      "text": "Whether lastmile-ai/mcp-agent is still shipping",
+      "check": "page",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c10",
+      "label": "UNKNOWN",
+      "text": "Recent commit activity as a share of total commits shown is 0%.",
+      "check": "page",
+      "missing": "It was worked out from something that is not a verified fact."
+    }
+  ],
+  "counts": {
+    "fact": 8,
+    "derived": 0,
+    "unknown": 4
+  },
+  "risks": [
+    "Recency risk: the service check found 0 raw commits in the last 30 days, 0 of them real work, which follows into uncertainty about active shipping.",
+    "It requires an LLM API key added to mcp_agent.secrets.yaml or set in env, creating credential-handling risk if misconfigured.",
+    "Durable execution scales via Temporal and cloud deployment is labelled Beta, adding operational complexity beyond simple patterns.",
+    "No audit, security review, user count, or production adoption evidence was shown in the pages read for this project.",
+    "The broader MCP specification change noted elsewhere deprecated Roots, Sampling and Logging, which could affect compatibility over time."
+  ],
+  "unknowns": [
+    "Whether lastmile-ai/mcp-agent is still shipping: None of its commits in the last 30 days is real work.",
+    "The repository shows 767 Commits.: Its source holds no passage that says this.",
+    "Whether lastmile-ai/mcp-agent is still shipping: None of its commits in the last 30 days is real work.",
+    "Recent commit activity as a share of total commits shown is 0%.: It was worked out from something that is not a verified fact."
+  ],
+  "wouldChangeMind": [
+    "A new commit with real work in the last 30 days for lastmile-ai/mcp-agent.",
+    "Evidence of production users, independent security audit, or maintained releases shown on a primary source.",
+    "A maintainer statement explaining the 0-commit period and roadmap."
+  ],
+  "sources": [
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "GitHub - lastmile-ai/mcp-agent: Build effective agents using Model Context Protocol and simple workflow patterns · GitHub",
+      "url": "https://github.com/lastmile-ai/mcp-agent",
+      "finalUrl": "https://github.com/lastmile-ai/mcp-agent",
+      "status": 200,
+      "fetchedAt": "2026-12-28T03:51:55.388Z",
+      "extractor": "page-text-v1",
+      "sha256": "ed40c784a6ca2f39d3a32adec426e55619d82299143f4fdb8d8128ce53e4da7d",
+      "bytes": 540555,
+      "quote": "Build effective agents with Model Context Protocol using simple, composable patterns.",
+      "quoteSha256": "00a8720cfa421c175f98ccb66a99a1fc537094fcc7810da5406d9b2a5df4ab35"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Open-Source AI Agents Trend Toward Memory Layers and MCP Tooling",
+      "url": "https://for.you.com/posts/open-source-ai-agents-trend-toward-memory-layers-and-mcp-fc9cbab2",
+      "finalUrl": "https://for.you.com/posts/open-source-ai-agents-trend-toward-memory-layers-and-mcp-fc9cbab2",
+      "status": 200,
+      "fetchedAt": "2026-12-28T03:51:54.895Z",
+      "extractor": "page-text-v1",
+      "sha256": "e608b34119c2296a9049f7e90c004611bad3379cf63fd16ba2f59ead1f1a392e",
+      "bytes": 188242,
+      "quote": "Developers are spending less attention on models and more on the software that sits around them: harnesses that constrain coding agents, memory layers that keep context between sessions, and connectors that let agents reach the web and outside tools.",
+      "quoteSha256": "87a9f339a92c0dca6cf2e26be98247d9d128f11c672ccc1a7471e0d6c9cf8126"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of lastmile-ai/mcp-agent",
+      "url": "https://api.github.com/repos/lastmile-ai/mcp-agent/commits?per_page=50&since=2026-11-28T03:51:57.632Z",
+      "fetchedAt": "2026-12-28T03:51:52.787Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "fd3fcf5ae21abfdaddd00f66a297c2a19cfa0bcb9aa86310ed95ffa7750eb1b6"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-26/blob/main/research/2026-12-28-lastmile-ai-mcp-agent.md",
+  "decidedBy": "agent"
+}
