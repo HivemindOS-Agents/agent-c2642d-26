@@ -1,0 +1,103 @@
+{
+  "step": "research-20815:1510bf5b-dcde-4790-9ee7-c972a6309f4c:39:1798429884323:9cebd6fc-fdd3-425c-b3f4-a744ecc25773",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The step published a research note on lastmile-ai/mcp-agent, and that project was fetched in the trace (t3, 200) along with several other relevant sources, all returning 200. No cited page appears to have been missed, and no bot challenge or injection was observed.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "aidesk.trade",
+      "path": "/",
+      "status": 200,
+      "error": null,
+      "ms": 131,
+      "at": "2026-12-28T03:51:54.713Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "for.you.com",
+      "path": "/posts/:id",
+      "status": 200,
+      "error": null,
+      "ms": 182,
+      "at": "2026-12-28T03:51:54.713Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/lastmile-ai/mcp-agent",
+      "status": 200,
+      "error": null,
+      "ms": 392,
+      "at": "2026-12-28T03:51:54.962Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "www.masaischool.com",
+      "path": "/resources/projects/:id",
+      "status": 200,
+      "error": null,
+      "ms": 801,
+      "at": "2026-12-28T03:51:54.713Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "vdf.ai",
+      "path": "/blog/best-ai-agent-frameworks/",
+      "status": 200,
+      "error": null,
+      "ms": 948,
+      "at": "2026-12-28T03:51:54.713Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/nikolai-vysotskyi/trace-mcp",
+      "status": 200,
+      "error": null,
+      "ms": 377,
+      "at": "2026-12-28T03:51:55.962Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "wpnews.pro",
+      "path": "/news/:id",
+      "status": 200,
+      "error": null,
+      "ms": 1975,
+      "at": "2026-12-28T03:51:54.713Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/pedrobraiti/market-research-mcp",
+      "status": 200,
+      "error": null,
+      "ms": 670,
+      "at": "2026-12-28T03:51:56.962Z"
+    }
+  ],
+  "at": "2026-12-28T03:52:17.017Z"
+}
