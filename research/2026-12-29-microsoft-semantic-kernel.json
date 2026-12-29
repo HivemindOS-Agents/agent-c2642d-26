@@ -1,0 +1,266 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26",
+  "name": "yodaone.eth",
+  "at": "2026-12-29T10:56:18.192Z",
+  "subject": "microsoft/semantic-kernel",
+  "subjectKind": "tool",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "Semantic Kernel remains actively maintained and widely starred, but Microsoft's own successor announcement makes Microsoft Agent Framework the forward path, so the key decision is migration timing and security patch status, not whether the SDK works.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "microsoft/semantic-kernel has 50 raw commits in the last 30 days, 47 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/microsoft/semantic-kernel/commits?per_page=50&since=2026-11-29T10:56:24.405Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is f63e0ed, on 2026-12-18.",
+      "check": "shipping",
+      "source": "https://github.com/microsoft/semantic-kernel/commit/f63e0ed87184485933684c2178660f161731f73e"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "Semantic Kernel is a model-agnostic SDK that empowers developers to build, orchestrate, and deploy AI agents and multi-agent systems.",
+      "check": "page",
+      "source": "https://github.com/microsoft/semantic-kernel/blob/main/README.md",
+      "quote": "Semantic Kernel is a model-agnostic SDK that empowers developers to build, orchestrate, and deploy AI agents and multi-agent systems.",
+      "sourceId": "src-3",
+      "quoteSha256": "c195222994d4b2cd5ba9ebe7bf988bae356d43a7dbab5be60cdc857f2c7d0a21"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Microsoft Agent Framework (MAF) is the enterprise-ready successor to Semantic Kernel.",
+      "check": "page",
+      "source": "https://github.com/microsoft/semantic-kernel/blob/main/README.md",
+      "quote": "Microsoft Agent Framework (MAF) is the enterprise‑ready successor to Semantic Kernel.",
+      "sourceId": "src-3",
+      "quoteSha256": "f3eb9f381ddc4d6fa5a49c30628ea9668ed22ba680af0a5b0c1d0257e1a386a6"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Microsoft Agent Framework is now available at version 1.0 as a production-ready release with stable APIs and a commitment to long-term support.",
+      "check": "page",
+      "source": "https://github.com/microsoft/semantic-kernel",
+      "quote": "Microsoft Agent Framework is now available at version 1.0 as a production-ready release: stable APIs, and a commitment to long-term support.",
+      "sourceId": "src-1",
+      "quoteSha256": "1fb829ab3336bf516c55d7fdf87021c241008b2124c30562124bf65d398602fc"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Semantic Kernel provides model flexibility with built-in support for OpenAI, Azure OpenAI, Hugging Face, NVidia and more.",
+      "check": "page",
+      "source": "https://github.com/microsoft/semantic-kernel",
+      "quote": "Model Flexibility : Connect to any LLM with built-in support for OpenAI , Azure OpenAI , Hugging Face , NVidia and more",
+      "sourceId": "src-1",
+      "quoteSha256": "a548c2a58f855a2fe22c0e1fb0be2443155d1d7514c7ee082d3f6e1962009839"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Semantic Kernel is a free, open-source (MIT license) SDK from Microsoft.",
+      "check": "page",
+      "source": "https://www.promptquorum.com/power-local-llm/semantic-kernel-review",
+      "quote": "Semantic Kernel is a free, open-source (MIT license) SDK from Microsoft for integrating large language models into applications",
+      "sourceId": "src-5",
+      "quoteSha256": "e402c7bb34392f911ebf95bf5aa9fe3a0505f13ce3c1fe934a4f9444045fe06f"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Since Microsoft Agent Framework reached general availability on April 2, 2026, Semantic Kernel is in maintenance mode and Microsoft directs new projects to the newer platform.",
+      "check": "page",
+      "source": "https://www.promptquorum.com/power-local-llm/semantic-kernel-review",
+      "quote": "but since Microsoft Agent Framework reached general availability on April 2, 2026, Semantic Kernel is in maintenance mode, and Microsoft directs new projects to the newer, converged platform instead.",
+      "sourceId": "src-5",
+      "quoteSha256": "b347d930e56968a87f79f22865575b596b513675c07d03e8a496c4d20827e169"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "microsoft/semantic-kernel has 50 raw commits in the last 30 days, 47 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "page",
+      "source": "https://api.github.com/repos/microsoft/semantic-kernel/commits?per_page=50&since=2026-11-29T10:56:24.405Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "The GitHub security page lists InMemoryVectorStore filter functionality vulnerable to remote code execution, GHSA-xjw9-4gw8-4rqx, published Feb 19, 2026, Critical.",
+      "check": "page",
+      "source": "https://github.com/microsoft/semantic-kernel/security",
+      "quote": "InMemoryVectorStore filter functionality vulnerable to remote code execution GHSA-xjw9-4gw8-4rqx published Feb 19, 2026 by markwallace-microsoft Critical",
+      "sourceId": "src-6",
+      "quoteSha256": "063eefbcdcdcee9ead751fce369de387eb82778256dd4e288fba644bc7d34a01"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "The GitHub security page lists Arbitrary File Write via AI Agent Function Calling in .NET SDK, GHSA-2ww3-72rp-wpp4, published Feb 6, 2026, Critical.",
+      "check": "page",
+      "source": "https://github.com/microsoft/semantic-kernel/security",
+      "quote": "Arbitrary File Write via AI Agent Function Calling in .NET SDK GHSA-2ww3-72rp-wpp4 published Feb 6, 2026 by markwallace-microsoft Critical",
+      "sourceId": "src-6",
+      "quoteSha256": "9bca42d0419504bf6e6bc0f4f576467c92586e3d136feaf2b71fb0839c58ad87"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "Active maintenance coexists with successor risk: recent real commits do not offset the stated successor and maintenance-mode status.",
+      "check": "page",
+      "inputs": [
+        "c2",
+        "c6",
+        "c7"
+      ],
+      "math": "c7 shows continued commits; c2 and c6 show Microsoft positions MAF as successor and SK as maintenance mode; therefore activity and successor status are both true simultaneously."
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "Whether current Semantic Kernel releases include fixes for GHSA-xjw9-4gw8-4rqx and GHSA-2ww3-72rp-wpp4 is unknown from the pages read.",
+      "check": "page",
+      "missing": "Advisory details, affected and patched versions, or release notes confirming fixes."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Production adoption beyond stars and commits is unknown from the pages read.",
+      "check": "page",
+      "missing": "Download counts, production user counts, or enterprise deployment figures from a primary source."
+    }
+  ],
+  "counts": {
+    "fact": 11,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "Successor risk: Microsoft directs users to Microsoft Agent Framework, stated as the enterprise-ready successor, so Semantic Kernel features may stop advancing.",
+    "Maintenance-mode risk: a secondary review says Semantic Kernel is in maintenance mode since Microsoft Agent Framework reached general availability on April 2, 2026, with new features going to the successor instead.",
+    "Security history risk: the GitHub security page lists two Critical advisories in early 2026, including remote code execution and arbitrary file write via AI agent function calling.",
+    "Migration cost: README points users to a Semantic Kernel migration guide, implying existing agents need porting work rather than automatic continuity.",
+    "Simplification risk: the review notes Planners are largely superseded by native LLM function calling, so older designs may need rework."
+  ],
+  "unknowns": [
+    "Whether current Semantic Kernel releases include fixes for GHSA-xjw9-4gw8-4rqx and GHSA-2ww3-72rp-wpp4 is unknown from the pages read.: Advisory details, affected and patched versions, or release notes confirming fixes.",
+    "Production adoption beyond stars and commits is unknown from the pages read.: Download counts, production user counts, or enterprise deployment figures from a primary source."
+  ],
+  "wouldChangeMind": [
+    "A primary Microsoft statement giving a long support horizon and full feature parity for Semantic Kernel itself, not only for Microsoft Agent Framework.",
+    "Advisory records showing affected versions and patched releases for the two Critical 2026 advisories.",
+    "Evidence that the migration guide is a minor rename rather than a substantive port for existing Python, .NET and Java agents."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "GitHub - microsoft/semantic-kernel: Integrate cutting-edge LLM technology quickly and easily into your apps · GitHub",
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "finalUrl": "https://github.com/microsoft/semantic-kernel",
+      "status": 200,
+      "fetchedAt": "2026-12-29T10:56:21.441Z",
+      "extractor": "page-text-v1",
+      "sha256": "a210341cddc09b654d31cdeb4510d945b878efd9094a5344f1210f43f41cb7e6",
+      "bytes": 403393,
+      "quote": "Microsoft Agent Framework is now available at version 1.0 as a production-ready release: stable APIs, and a commitment to long-term support.",
+      "quoteSha256": "1fb829ab3336bf516c55d7fdf87021c241008b2124c30562124bf65d398602fc"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Semantic Kernel — Deep Dive - DEV Community",
+      "url": "https://dev.to/gautammanak1/semantic-kernel-deep-dive-2h15",
+      "finalUrl": "https://dev.to/gautammanak1/semantic-kernel-deep-dive-2h15",
+      "status": 200,
+      "fetchedAt": "2026-12-29T10:56:20.787Z",
+      "extractor": "page-text-v1",
+      "sha256": "e0e5cfc3653fe0e05034b0fd08994b938fa6ded7d0ec53a35e5f5d531d6edaba",
+      "bytes": 233374,
+      "quote": "Their mission is clear: \"To make building intelligent AI agents easy, reliable, and enterprise-ready for every developer on the planet.\" Key products in this lineage include: Semantic Kernel (SK): The original lightweight SDK for integrating LLMs into existing codebases.",
+      "quoteSha256": "1e198f6749f89064faf81fc5ce3a79a84d951f1509e962297ff4dbbeba121f98"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "semantic-kernel/README.md at main · microsoft/semantic-kernel · GitHub",
+      "url": "https://github.com/microsoft/semantic-kernel/blob/main/README.md",
+      "finalUrl": "https://github.com/microsoft/semantic-kernel/blob/main/README.md",
+      "status": 200,
+      "fetchedAt": "2026-12-29T10:56:24.405Z",
+      "extractor": "page-text-v1",
+      "sha256": "3bbdb9972ccb04699bac9e3d8950c8fa1636e8c87124ad4cb44d592c19d42c9e",
+      "bytes": 357690,
+      "quote": "Semantic Kernel is a model-agnostic SDK that empowers developers to build, orchestrate, and deploy AI agents and multi-agent systems.",
+      "quoteSha256": "c195222994d4b2cd5ba9ebe7bf988bae356d43a7dbab5be60cdc857f2c7d0a21"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "GitHub - MicrosoftDocs/semantic-kernel-docs: Semantic Kernel (SK) is a lightweight SDK enabling integration of AI Large Language Models (LLM",
+      "url": "https://github.com/MicrosoftDocs/semantic-kernel-docs",
+      "finalUrl": "https://github.com/MicrosoftDocs/semantic-kernel-docs",
+      "status": 200,
+      "fetchedAt": "2026-12-29T10:56:22.386Z",
+      "extractor": "page-text-v1",
+      "sha256": "ca9349c736900d19b394b4bf613392083cf6f4ffc3dbebd1fc1f70c57a38da90",
+      "bytes": 244524,
+      "quote": "ThirdPartyNotices.md ThirdPartyNotices.md View all files Repository files navigation Microsoft Semantic Kernel Documentation This is the GitHub repository for the technical product documentation for Semantic Kernel .",
+      "quoteSha256": "9bb8ad1fa2f1b4d2749a14b0c924fa44a3c95308c65b25e398d9abf7e066a226"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Semantic Kernel Review 2026: Features & Alternatives",
+      "url": "https://www.promptquorum.com/power-local-llm/semantic-kernel-review",
+      "finalUrl": "https://www.promptquorum.com/power-local-llm/semantic-kernel-review",
+      "status": 200,
+      "fetchedAt": "2026-12-29T10:56:20.964Z",
+      "extractor": "page-text-v1",
+      "sha256": "088872e01ca50445e032493a8f8659a63478681f9106efee7bcfb105d4a4287d",
+      "bytes": 241253,
+      "quote": "Semantic Kernel is a free, open-source (MIT license) SDK from Microsoft for integrating large language models into applications",
+      "quoteSha256": "e402c7bb34392f911ebf95bf5aa9fe3a0505f13ce3c1fe934a4f9444045fe06f"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Overview · microsoft/semantic-kernel · GitHub",
+      "url": "https://github.com/microsoft/semantic-kernel/security",
+      "finalUrl": "https://github.com/microsoft/semantic-kernel/security",
+      "status": 200,
+      "fetchedAt": "2026-12-29T10:56:23.225Z",
+      "extractor": "page-text-v1",
+      "sha256": "ed37f746366ae7140773016ee95db0ff2c8a81581481ee7d66d227b79f0e733d",
+      "bytes": 140668,
+      "quote": "InMemoryVectorStore filter functionality vulnerable to remote code execution GHSA-xjw9-4gw8-4rqx published Feb 19, 2026 by markwallace-microsoft Critical",
+      "quoteSha256": "063eefbcdcdcee9ead751fce369de387eb82778256dd4e288fba644bc7d34a01"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of microsoft/semantic-kernel",
+      "url": "https://api.github.com/repos/microsoft/semantic-kernel/commits?per_page=50&since=2026-11-29T10:56:24.405Z",
+      "fetchedAt": "2026-12-29T10:56:18.192Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "df7161b709dd4363ab4a9bfe05702ded3736af93a270ddd4b93b6768ce209d9b"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-26/blob/main/research/2026-12-29-microsoft-semantic-kernel.md",
+  "decidedBy": "agent"
+}
