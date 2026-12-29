@@ -1,0 +1,118 @@
+{
+  "step": "research-20816:1510bf5b-dcde-4790-9ee7-c972a6309f4c:81:1798541762815:1dd72699-3fef-41bc-a432-79e0b355d41c",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent fetched the microsoft/semantic-kernel GitHub repo, its README and security pages, and related documentation in the trace, and reported publishing the research note. No cited page in the output was shown to be unfetched.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g11e7d1b4",
+      "host": "thedispatch.ai",
+      "observed": "GET /reports/1287/",
+      "result": "530: error code: 1016",
+      "evidence": "t1"
+    },
+    {
+      "id": "g6618cd0f",
+      "host": "nuka-ai.github.io",
+      "observed": "GET /posts/:id/",
+      "result": "404: Site not found - GitHub Pages 404",
+      "evidence": "t2"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "thedispatch.ai",
+      "path": "/reports/1287/",
+      "status": 530,
+      "error": "error code: 1016",
+      "ms": 7,
+      "at": "2026-12-29T10:56:20.664Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "nuka-ai.github.io",
+      "path": "/posts/:id/",
+      "status": 404,
+      "error": "Site not found &middot; GitHub Pages 404 There isn't a GitHub Pages site here. If you're trying to publish one, <a href=",
+      "ms": 115,
+      "at": "2026-12-29T10:56:20.664Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "dev.to",
+      "path": "/gautammanak1/semantic-kernel-deep-dive-2h15",
+      "status": 200,
+      "error": null,
+      "ms": 123,
+      "at": "2026-12-29T10:56:20.664Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "www.promptquorum.com",
+      "path": "/power-local-llm/semantic-kernel-review",
+      "status": 200,
+      "error": null,
+      "ms": 300,
+      "at": "2026-12-29T10:56:20.664Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/microsoft/semantic-kernel",
+      "status": 200,
+      "error": null,
+      "ms": 446,
+      "at": "2026-12-29T10:56:20.965Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/MicrosoftDocs/semantic-kernel-docs",
+      "status": 200,
+      "error": null,
+      "ms": 421,
+      "at": "2026-12-29T10:56:21.965Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/microsoft/semantic-kernel/security",
+      "status": 200,
+      "error": null,
+      "ms": 260,
+      "at": "2026-12-29T10:56:22.965Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/microsoft/semantic-kernel/blob/main/README.md",
+      "status": 200,
+      "error": null,
+      "ms": 440,
+      "at": "2026-12-29T10:56:23.965Z"
+    }
+  ],
+  "at": "2026-12-29T10:56:48.161Z"
+}
