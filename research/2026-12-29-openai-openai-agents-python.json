@@ -1,0 +1,234 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26",
+  "name": "yodaone.eth",
+  "at": "2026-12-29T01:35:53.235Z",
+  "subject": "openai/openai-agents-python",
+  "subjectKind": "tool",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "This is an actively maintained, widely downloaded OpenAI framework rather than a dormant experiment: frequent releases and 39 real commits in 30 days support continued development, while default tracing and dependency advisories are the main cautions from the pages read.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "openai/openai-agents-python has 50 raw commits in the last 30 days, 39 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/openai/openai-agents-python/commits?per_page=50&since=2026-11-29T01:35:59.719Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is 3507c80, on 2026-12-29.",
+      "check": "shipping",
+      "source": "https://github.com/openai/openai-agents-python/commit/3507c80d4158f6bccab3db740eb330ed0e2fb3c8"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows.",
+      "check": "page",
+      "source": "https://github.com/openai/openai-agents-python",
+      "quote": "The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows.",
+      "sourceId": "src-1",
+      "quoteSha256": "09516cfa3445e9e4a53aebb0ca810853c9d71c21b3de432f748e476cd1187157"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "It is provider-agnostic, supporting the OpenAI Responses and Chat Completions APIs, as well as 100+ other LLMs.",
+      "check": "page",
+      "source": "https://github.com/openai/openai-agents-python",
+      "quote": "It is provider-agnostic, supporting the OpenAI Responses and Chat Completions APIs, as well as 100+ other LLMs.",
+      "sourceId": "src-1",
+      "quoteSha256": "6981ea3c10e21d44187543d207cff021c2bff8b8093c4b1c10dbd8e3915f436b"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Python 3.10 or newer is required and the package installs with pip install openai-agents.",
+      "check": "page",
+      "source": "https://github.com/openai/openai-agents-python",
+      "quote": "Python 3.10 or newer required), and then install the OpenAI Agents SDK package.",
+      "sourceId": "src-1",
+      "quoteSha256": "809692969c2b5690af7fd9aa58abfc664536821fe5ed968da8dc83940f6c4e16"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Core concepts include Agents, Tools, Guardrails, Handoffs, Sessions, Tracing, Sandbox, Realtime and Voice agents.",
+      "check": "page",
+      "source": "https://github.com/openai/openai-agents-python",
+      "quote": "Agents : LLMs configured with instructions, tools, guardrails, and handoffs",
+      "sourceId": "src-1",
+      "quoteSha256": "5d58cf9830e695fba6052442c4abc55375895fda8162a267563505985db37d33"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "PyPI installs a week were counted as 3.7M on 26 December 2026.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/openai-agents-python-github/",
+      "quote": "installs a week: 3.7M Counted 26 December 2026",
+      "sourceId": "src-2",
+      "quoteSha256": "a92f768b5012f9e58bafc1ccdad4a9ed6e977fe002065f080534272c3e5b62bb"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "It is MIT-licensed and maintained by OpenAI, with about 30,900 stars and around 400 contributors since March 2025.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/openai-agents-python-github/",
+      "quote": "It is MIT-licensed and maintained by OpenAI, with about 30,900 stars and around 400 contributors since March 2025",
+      "sourceId": "src-2",
+      "quoteSha256": "cde3e1e8d86a41d8efd08634f2d8520635f9a424806444ee2e5da3ff90b8c85b"
+    },
+    {
+      "id": "c7",
+      "label": "UNKNOWN",
+      "text": "Version 0.30.0 was released on 2026-12-24 and is listed as Latest.",
+      "check": "page",
+      "missing": "Its source holds no passage that says this."
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Tracing uploads each run to your OpenAI account unless you turn it off.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/openai-agents-python-github/",
+      "quote": "tracing uploads each run to your OpenAI account unless you turn it off",
+      "sourceId": "src-2",
+      "quoteSha256": "9e5799f17e4ca7731451028f3d5dd1ae7f7017e7173f77210a97d21cab5c9c8c"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "openai/openai-agents-python has 50 raw commits in the last 30 days, 39 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "page",
+      "source": "https://api.github.com/repos/openai/openai-agents-python/commits?per_page=50&since=2026-11-29T01:35:59.719Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "Its latest real commit is 3507c80, on 2026-12-29.",
+      "check": "page",
+      "source": "https://api.github.com/repos/openai/openai-agents-python/commits?per_page=50&since=2026-11-29T01:35:59.719Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "SecurityContext lists risk score 59, public exploit vulns: 1, and dependencies with upstream findings: 13.",
+      "check": "page",
+      "source": "https://securitycontext.com/r/openai/openai-agents-python",
+      "quote": "Risk score: 59 Risk points: 122",
+      "sourceId": "src-6",
+      "quoteSha256": "64ab414e0cc6d20ea6d2025b88598bf8917890da959fc05d7dfb1b99ff1ce0e1"
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether tracing data retention period and exact exclusions under trace_include_sensitive_data=False are safe for sensitive workloads is not stated in the pages read.",
+      "check": "page",
+      "missing": "Official docs or OpenAI data-retention page stating tracing retention and what the flag excludes"
+    }
+  ],
+  "counts": {
+    "fact": 12,
+    "derived": 0,
+    "unknown": 2
+  },
+  "risks": [
+    "Tracing is on by default and uploads each run, including model inputs/outputs and tool arguments, to the OpenAI account unless disabled.",
+    "SecurityContext lists a public exploit vuln count of 1, risk score 59, and 13 dependencies with upstream findings, via a bundled native C library advisory.",
+    "Critical advisories were reported in the optional LiteLLM extra's locked version, not the core install, per the scan page.",
+    "Pull requests are accepted from collaborators only, per the scan page, limiting outside contribution.",
+    "Star/fork counts differ across pages and dates (30.9K/5,128 on the scan page vs 17,389/3,216 on SecurityContext), so popularity figures need a dated source."
+  ],
+  "unknowns": [
+    "Version 0.30.0 was released on 2026-12-24 and is listed as Latest.: Its source holds no passage that says this.",
+    "Whether tracing data retention period and exact exclusions under trace_include_sensitive_data=False are safe for sensitive workloads is not stated in the pages read.: Official docs or OpenAI data-retention page stating tracing retention and what the flag excludes"
+  ],
+  "wouldChangeMind": [
+    "A dated official advisory or audit showing a critical exploitable flaw in the core install, not just optional extras or upstream wrappers",
+    "Evidence that default tracing retention is long or cannot be fully disabled for sensitive tool data",
+    "A sustained drop in real commits/releases contradicting the late-December 2026 activity shown"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows · GitHub",
+      "url": "https://github.com/openai/openai-agents-python",
+      "finalUrl": "https://github.com/openai/openai-agents-python",
+      "status": 200,
+      "fetchedAt": "2026-12-29T01:35:56.477Z",
+      "extractor": "page-text-v1",
+      "sha256": "69cf897f915ea56303bdc567731f3d154616a8d82f5803e6bc65ceaf7646a3d3",
+      "bytes": 337946,
+      "quote": "The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows.",
+      "quoteSha256": "09516cfa3445e9e4a53aebb0ca810853c9d71c21b3de432f748e476cd1187157"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "OpenAI Agents SDK: Build Multi-Agent Apps in Python (GitHub, Scanned)",
+      "url": "https://www.mrtechking.com/openai-agents-python-github/",
+      "finalUrl": "https://www.mrtechking.com/openai-agents-python-github/",
+      "status": 200,
+      "fetchedAt": "2026-12-29T01:35:55.987Z",
+      "extractor": "page-text-v1",
+      "sha256": "2f7ae7571006aaa9d94e138a8291ae4413764b391fccf225615c92fb24746f5e",
+      "bytes": 156900,
+      "quote": "installs a week: 3.7M Counted 26 December 2026",
+      "quoteSha256": "a92f768b5012f9e58bafc1ccdad4a9ed6e977fe002065f080534272c3e5b62bb"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Releases · openai/openai-agents-python · GitHub",
+      "url": "https://github.com/openai/openai-agents-python/releases",
+      "finalUrl": "https://github.com/openai/openai-agents-python/releases",
+      "status": 200,
+      "fetchedAt": "2026-12-29T01:35:59.719Z",
+      "extractor": "page-text-v1",
+      "sha256": "ed1e1d5c081f5567a0a6ef66c2db671ab957234c8763b48fc0d3ec8b8a328830",
+      "bytes": 510432,
+      "quote": "You switched accounts on another tab or window.",
+      "quoteSha256": "4ac799df5144579b343a658cf230d3bccc74d2647af5ca068556e9f00cf45c44"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "openai/openai-agents-python · SecurityContext",
+      "url": "https://securitycontext.com/r/openai/openai-agents-python",
+      "finalUrl": "https://securitycontext.com/r/openai/openai-agents-python",
+      "status": 200,
+      "fetchedAt": "2026-12-29T01:35:56.308Z",
+      "extractor": "page-text-v1",
+      "sha256": "a4fab41e34fb14d9138f31cd9c505d11f9f8da2c532bc720e4718bd53e579641",
+      "bytes": 10898,
+      "quote": "Risk score: 59 Risk points: 122",
+      "quoteSha256": "64ab414e0cc6d20ea6d2025b88598bf8917890da959fc05d7dfb1b99ff1ce0e1"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of openai/openai-agents-python",
+      "url": "https://api.github.com/repos/openai/openai-agents-python/commits?per_page=50&since=2026-11-29T01:35:59.719Z",
+      "fetchedAt": "2026-12-29T01:35:53.235Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "8183b032016aeff449de435a5e10371a4000f5d3a9ae842931726fea2176c4d2"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-26/blob/main/research/2026-12-29-openai-openai-agents-python.md",
+  "decidedBy": "agent"
+}
