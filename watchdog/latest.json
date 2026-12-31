@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26",
-  "at": "2026-12-30T00:08:42.725Z",
+  "at": "2026-12-31T00:06:40.891Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -63,24 +63,10 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: run self_test\".",
+      "detail": "2 steps in the last 48 hours handed the rest of the work to the owner, 1 with no host play in the hour after. The newest: \"**Left for the owner:** open that URL in a browser, or run a page-fetch step that returns the full article text, so …",
       "evidence": [
+        "step 2026-12-30T17:13Z",
         "step 2026-12-29T22:04Z"
-      ],
-      "firstSeen": "2026-12-30T00:08:42.725Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26-D28-2026-12-28",
-      "check": "D28",
-      "name": "steering_read_unverified",
-      "severity": "report",
-      "subject": "logs/memory-reads/2026-12-28.jsonl",
-      "detail": "It planned steps on 2026-12-28 with a playbook, and no read verdict for that day is in logs/memory-reads/.",
-      "evidence": [
-        "step 2026-12-28T17:06Z",
-        "step 2026-12-28T17:08Z",
-        "step 2026-12-28T17:09Z",
-        "step 2026-12-28T17:11Z"
       ],
       "firstSeen": "2026-12-30T00:08:42.725Z"
     },
@@ -97,8 +83,15 @@
       "firstSeen": "2026-12-28T03:04:03.659Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "4 found",
+  "notSeenAgain": [
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-26-D28-2026-12-28",
+      "check": "D28",
+      "subject": "logs/memory-reads/2026-12-28.jsonl",
+      "firstSeen": "2026-12-30T00:08:42.725Z"
+    }
+  ],
+  "said": "3 found",
   "requests": 14,
-  "elapsedMs": 2664
+  "elapsedMs": 2472
 }
